@@ -15,12 +15,12 @@ export function Contador(){
 
     return (
         <View style={styles.ViewStyle}>
-            <Text>Contador: {contador}</Text>
+            <Text style={styles.TextStyle}>Contador: {contador}</Text>
             <Pressable onPress={incrementar} style={styles.incrementar}> 
-            <Text>Incrementar</Text>
+            <Text style={styles.ButtonTextStyle}>Incrementar</Text>
             </Pressable>
             <Pressable onPress={decrecer} style={styles.decrecer}> 
-            <Text>Decrecer</Text>
+            <Text style={styles.ButtonTextStyle}>Decrecer</Text>
             </Pressable>
         </View>
     )
@@ -29,13 +29,32 @@ export function Contador(){
 
 const styles = StyleSheet.create({
     ViewStyle : {
-        flexDirection: "row"
+        justifyContent: "center",
+        paddingHorizontal: 20
     },
     incrementar:{
-        backgroundColor : "green"
+        backgroundColor : "green",
+        width: 150,
+        margin: 10,
+        padding:10,
+        borderRadius: 4
     },
     decrecer:{
-        backgroundColor : "red"
+        backgroundColor : "red",
+        width: 150,
+        margin: 10,
+        padding:10,
+        borderRadius: 4
+    },
+    TextStyle :{
+        textAlign: "center",
+        fontSize: 25,
+        padding : 10
+
+    },
+    ButtonTextStyle:{
+        color: "white",
+        textAlign: "center",
     }
 })
 

@@ -3,18 +3,18 @@ import { useState } from "react";
 
 
 
-export function Tarjeta(props){
+export function Tarjeta(props :{title : string}){
 
-    const [isSelected, setSelection] = useState(false);
+    const [isSelected , setSelection] = useState(false);
 
     const changeColor = () =>{
         setSelection(!isSelected)
     };
-    function getTextColor(isSelected){
+    function getTextColor(isSelected : Boolean){
         return isSelected? (styles.TextStyle):(styles.TextStyleSelected)
     };
-    function getViewColor(isSelected){
-        return isSelected? (styles.ViewStyles):(styles.ViewStyleSelected)
+    function getViewColor(isSelected : Boolean){
+        return isSelected? (styles.ViewStyle):(styles.ViewStyleSelected)
     }
 
 
@@ -29,7 +29,7 @@ export function Tarjeta(props){
 
 
 const styles = StyleSheet.create({
-    ViewStyles:{
+    ViewStyle:{
         backgroundColor: "#808080",
         width:280,
         height:50,
