@@ -1,4 +1,4 @@
-import { Tarjeta } from "../../components/Tarjeta";
+import { Tarjeta } from "../components/Tarjeta";
 import { StyleSheet, View, Text } from "react-native";
 
 

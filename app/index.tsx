@@ -1,5 +1,5 @@
-import { StyleSheet, View, Text } from "react-native";
-import { Contador } from "../../components/Contador";
+import { StyleSheet, View} from "react-native";
+import { Contador } from "../components/Contador";
 
 
 

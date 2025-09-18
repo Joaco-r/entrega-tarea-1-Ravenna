@@ -1,8 +1,9 @@
+import { View,Text } from "react-native"
 
 export const Greetings1 = (props: {name: string}) => {
    
-    return <view>
-        <text>Hola {props.name}</text>
+    return <View>
+        <Text>Hola {props.name}</Text>
 
-    </view>
+    </View>
 }

@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Modal, StyleSheet, View, Text, Pressable, TextInput, TouchableWithoutFeedback} from "react-native";
+import { Modal, StyleSheet, View, Text, Pressable, TextInput} from "react-native";
 
 export function Change_name(){
 
@@ -38,7 +38,7 @@ export function Change_name(){
                 
                 <Pressable onPress={closeModal} style={styles.ModalBackground}>
                     <View style={styles.ViewStyle}>
-                        <TextInput style={styles.textInput} onChangeText={saveTextInput} placeholder="Nombre"/>
+                        <TextInput style={styles.textInput} onChangeText={saveTextInput} autoCapitalize="none" placeholder="Nombre"/>
                         <Pressable onPress={saveNewName}>
                             <Text style={styles.button}>Guardar</Text>
                         </Pressable>
