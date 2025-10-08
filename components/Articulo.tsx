@@ -2,7 +2,7 @@ import { useState } from 'react';
 import {Ionicons} from "@expo/vector-icons"
 import {View, Text, StyleSheet, Image, Pressable, Modal} from 'react-native';
 
-export function Articulo(props: {title:string, imageSource:object, price:string}){
+export function Articulo(props: {title:string, imageSource:object, price:number}){
 
     const [isModalVisible, setModalVisible] = useState(false);
     const [modalImageStyle, setModalImageStyle] = useState([styles.modalImageStyle, {resizeMode: "cover"}])
